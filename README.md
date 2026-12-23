@@ -9,6 +9,7 @@
 
 Construyo productos completos: apps móviles, web y sistemas que la gente usa todos los días. Trabajo como Backend Developer en **Alphadev** y **Global Business**, y estoy disponible para proyectos.
 
+<a href="https://grarddev.github.io"><img src="assets/boton-portafolio.svg" height="44" alt="Ver mi portafolio"></a>&nbsp;
 <a href="mailto:gerardprogramacion@gmail.com"><img src="assets/boton-correo.svg" height="44" alt="Escribirme por correo"></a>&nbsp;
 <a href="https://www.linkedin.com/in/gera-dev"><img src="assets/boton-linkedin.svg" height="44" alt="Mi LinkedIn"></a>
 
