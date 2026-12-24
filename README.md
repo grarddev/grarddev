@@ -44,7 +44,7 @@ App nativa de Android: le tomas foto a un ticket y saca comercio, fecha y total 
 Asistencia escolar con un solo código QR impreso en la entrada. El servidor pone la hora: cambiar el reloj del teléfono no sirve de nada.<br>
 `React Native` `Expo Router` `TypeScript` `Supabase` `PostgreSQL`
 
-También hice Linglish, Remember-me, un ERP para clínicas dentales, una app de pomodoro y la [landing de Prochoco](https://github.com/grarddev/landing-page-prochoco). El código de CalorIA, MiControl y Asistencia Azteca no es público.
+También hice Linglish, Remember-me, un ERP para clínicas dentales, una app de pomodoro y la landing de Prochoco. El código de CalorIA, MiControl y Asistencia Azteca no es público.
 
 ## Tecnologías
 
